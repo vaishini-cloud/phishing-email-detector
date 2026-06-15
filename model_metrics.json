@@ -1,0 +1,23 @@
+{
+  "models": {
+    "Random Forest": {
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "cv_mean": 1.0,
+      "cv_std": 0.0
+    },
+    "Gradient Boosting": {
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "cv_mean": 1.0,
+      "cv_std": 0.0
+    },
+    "Logistic Regression": {
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "cv_mean": 1.0,
+      "cv_std": 0.0
+    }
+  },
+  "best_model": "Random Forest"
+}
